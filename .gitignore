@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+model_a.csv
+model_b.csv
+model_c.csv
+
+diagnostics.txt
+
+presentation/
